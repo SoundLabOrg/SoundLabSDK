@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "soundlab-sdk"
+version = "0.1.0b0"
+description = "Sound Lab SDK — Discrete Harmonic Codebook Synthesis and Parametric Memory Grafting for Acoustic-RAG"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "Business Source License 1.1 (BSL 1.1) — converts to GPLv3 on 2030-01-01"}
+authors = [
+    { name = "Raja Muhammad Ali Asghar" },
+]
+keywords = ["audio", "acoustic-rag", "codebook", "harmonic-synthesis", "signal-processing"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+[project.optional-dependencies]
+torch = ["torch>=2.0", "torchaudio>=2.0"]
+dev = ["pytest", "numpy", "torch", "torchaudio"]
+
+[tool.setuptools.packages.find]
+include = ["soundlab_sdk*"]

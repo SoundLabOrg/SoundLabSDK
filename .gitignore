@@ -1,0 +1,10 @@
+*.pyc
+__pycache__/
+*.db
+*.egg-info/
+build/
+dist/
+.eggs/
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
